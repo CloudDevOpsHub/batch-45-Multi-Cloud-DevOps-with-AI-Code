@@ -72,3 +72,59 @@ Example 2
 echo "Hello there"
 echo "My name is $(whoami)"
 echo "Nice to meet you"
+
+-----------------
+
+
+whoami root
+
+
+Example Monitoring script  
+
+#!/bin/bash  
+echo "This is a shell script"
+echo "the hostname of this machine is "
+hostname 
+hostname -i
+ps
+echo "memory used in the machine "
+free
+echo "disk used in the machine "
+df -h
+echo "the above information from the machine"  
+SOMEVAR='explained by nilesssssshhhhhhhhhhhhhhhhh'  
+echo "$SOMEVAR"
+
+Expected Output 
+
+
+
+Example 4  of Arithmetic operations in linux 
+
+BoDMAS  
+
+#!/bin/bash
+# Add two numeric value
+((sum=10-5))
+#Print the result
+echo $sum
+
+
+
+
+Ansible Roles ?
+
+K8s 
+
+defaul vaule ? read ? ??????????  user input ???
+
+
+Example 5 Get User Input from the command line 
+
+
+#!/bin/bash
+echo "Enter Your email"
+read email
+echo "Welcome $email to Linux Learning session"
+
+
