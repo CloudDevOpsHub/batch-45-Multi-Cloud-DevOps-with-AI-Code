@@ -1,0 +1,56 @@
+#! bin/bash
+ls
+ps 
+touch patel
+pwd
+df -h 
+
+
+----------
+
+5 Montoring commnds
+
+hostname 
+uptime
+free -h
+df -f
+uname 
+du 
+
+
+-------------
+
+#!/bin/bash
+
+echo "****************************************"
+echo "       SYSTEM MONITORING REPORT"
+echo "****************************************"
+
+echo ""
+echo "********** HOSTNAME **********"
+hostname
+
+echo ""
+echo "********** SYSTEM UPTIME **********"
+uptime
+
+echo ""
+echo "********** MEMORY USAGE **********"
+free -h
+
+echo ""
+echo "********** DISK FILESYSTEM **********"
+df -f
+
+echo ""
+echo "********** KERNEL INFORMATION **********"
+uname
+
+echo ""
+echo "********** DISK USAGE **********"
+du
+
+echo ""
+echo "****************************************"
+echo "       MONITORING COMPLETED"
+echo "****************************************"
