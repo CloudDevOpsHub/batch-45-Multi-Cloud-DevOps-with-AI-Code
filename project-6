@@ -11,3 +11,25 @@ Step-2  Install Git
 sudo apt install git -y
 Step-3 Install Poppler (for pdf2image)
 sudo apt install poppler-utils -y
+
+
+---------------------
+
+
+Step-1 Download Code
+git clone https://github.com/CloudDevOpsHub/Application-Tracking-System.git
+
+
+Step-2  cd Application-Tracking-System
+
+Step-3 Set Up a Virtual Environment
+ python3 -m venv venv
+ source venv/bin/activate
+
+Step-4 Install Project Dependencies
+ pip install --upgrade pip
+ pip install -r requirements.txt
+ pip install google-generativeai
+
+
+
