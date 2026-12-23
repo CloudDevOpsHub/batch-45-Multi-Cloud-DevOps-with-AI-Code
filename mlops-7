@@ -6,7 +6,7 @@ python3 --version
 pip3 –version
 
 
-https://github.com/CloudDevOpsHub/MLOPS-Project
+git clone https://github.com/CloudDevOpsHub/MLOPS-Project
 cd MLOPS-Project
 
 python3 -m venv .mlops
