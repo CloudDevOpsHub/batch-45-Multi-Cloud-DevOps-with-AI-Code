@@ -64,6 +64,9 @@ docker tag it-career-api vikas4cloud/it-career-api:latest
 docker push vikas4cloud/it-career-api:latest
  
 Create Cluster using eksctl
+
+
+
 eksctl create cluster \
 --name mlops-cluster \
 --region ap-south-1 \
