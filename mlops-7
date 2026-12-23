@@ -79,3 +79,10 @@ eksctl create cluster \
 --nodes-max 3 \
 --managed 
 
+
+kubectl apply -f k8s-deploy.yml
+Check:
+kubectl get deployments
+kubectl get pods
+kubectl get svc
+
